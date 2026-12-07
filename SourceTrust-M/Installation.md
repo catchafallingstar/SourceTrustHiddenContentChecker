@@ -6,7 +6,7 @@ SourceTrust flags extractable text that may be invisible or difficult for a huma
 
 ## Install (Python 3.10+)
 
-From the unpacked `SourceTrust-MVP` directory:
+From the unpacked `SourceTrust-M` directory:
 
 ```bash
 python -m pip install .
