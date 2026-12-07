@@ -1,6 +1,6 @@
 # SourceTrust — Experimental Results
 
-SI 101 · Fall 2026 | SourceTrust MVP 0.1.0
+
 
 ## Objective
 
