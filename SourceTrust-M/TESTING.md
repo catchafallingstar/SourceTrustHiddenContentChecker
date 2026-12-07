@@ -4,7 +4,7 @@ SI 101 · Fall 2026 | SourceTrust MVP 0.1.0
 
 ## 1. Install and run on a PDF of your choice
 
-Requirements: Python 3.10+, pip, and PyMuPDF (installed by pip). These commands use Bash/WSL. Run them from the extracted `SourceTrust-MVP/` directory containing `pyproject.toml`.
+Requirements: Python 3.10+, pip, and PyMuPDF (installed by pip). These commands use Bash/WSL. Run them from the extracted `SourceTrust-M/` directory containing `pyproject.toml`.
 
 ```bash
 python -m pip install .
