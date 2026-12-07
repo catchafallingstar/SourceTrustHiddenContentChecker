@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sourcetrust-local"
+version = "0.1.0"
+description = "Explainable PDF text visibility screening for local AI workflows"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["PyMuPDF>=1.26,<2"]
+
+[project.scripts]
+sourcetrust = "sourcetrust.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

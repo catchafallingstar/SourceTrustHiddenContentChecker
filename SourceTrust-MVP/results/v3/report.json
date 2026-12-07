@@ -1,0 +1,289 @@
+{
+  "source": "../real_cases/fieldnet_v3.pdf",
+  "sha256": "fa7564ceacae8a823f66af48ffde6795d67f090dd7b69a6416d1e01410f8f3f2",
+  "pages": 39,
+  "flagged_spans": 0,
+  "thresholds": {
+    "small_font_pt": 3.0,
+    "max_alpha_8bit": 12,
+    "near_white_channel_min": 245,
+    "white_pixel_fraction_min": 0.95
+  },
+  "findings": [],
+  "page_stats": [
+    {
+      "page": 1,
+      "original_text_characters": 1678,
+      "retained_text_characters": 1678,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 2,
+      "original_text_characters": 2140,
+      "retained_text_characters": 2140,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 3,
+      "original_text_characters": 2471,
+      "retained_text_characters": 2471,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 4,
+      "original_text_characters": 2292,
+      "retained_text_characters": 2292,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 5,
+      "original_text_characters": 3192,
+      "retained_text_characters": 3192,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 6,
+      "original_text_characters": 3095,
+      "retained_text_characters": 3095,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 7,
+      "original_text_characters": 1855,
+      "retained_text_characters": 1855,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 8,
+      "original_text_characters": 2378,
+      "retained_text_characters": 2378,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 9,
+      "original_text_characters": 2863,
+      "retained_text_characters": 2863,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 10,
+      "original_text_characters": 2261,
+      "retained_text_characters": 2261,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 11,
+      "original_text_characters": 2735,
+      "retained_text_characters": 2735,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 12,
+      "original_text_characters": 2392,
+      "retained_text_characters": 2392,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 13,
+      "original_text_characters": 2838,
+      "retained_text_characters": 2838,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 14,
+      "original_text_characters": 2969,
+      "retained_text_characters": 2969,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 15,
+      "original_text_characters": 2816,
+      "retained_text_characters": 2816,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 16,
+      "original_text_characters": 2491,
+      "retained_text_characters": 2491,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 17,
+      "original_text_characters": 2602,
+      "retained_text_characters": 2602,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 18,
+      "original_text_characters": 2936,
+      "retained_text_characters": 2936,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 19,
+      "original_text_characters": 795,
+      "retained_text_characters": 795,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 20,
+      "original_text_characters": 1300,
+      "retained_text_characters": 1300,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 21,
+      "original_text_characters": 1935,
+      "retained_text_characters": 1935,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 22,
+      "original_text_characters": 1060,
+      "retained_text_characters": 1060,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 23,
+      "original_text_characters": 3755,
+      "retained_text_characters": 3755,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 24,
+      "original_text_characters": 2899,
+      "retained_text_characters": 2899,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 25,
+      "original_text_characters": 2840,
+      "retained_text_characters": 2840,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 26,
+      "original_text_characters": 1792,
+      "retained_text_characters": 1792,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 27,
+      "original_text_characters": 2223,
+      "retained_text_characters": 2223,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 28,
+      "original_text_characters": 492,
+      "retained_text_characters": 492,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 29,
+      "original_text_characters": 2864,
+      "retained_text_characters": 2864,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 30,
+      "original_text_characters": 1428,
+      "retained_text_characters": 1428,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 31,
+      "original_text_characters": 2511,
+      "retained_text_characters": 2511,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 32,
+      "original_text_characters": 2580,
+      "retained_text_characters": 2580,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 33,
+      "original_text_characters": 3092,
+      "retained_text_characters": 3092,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 34,
+      "original_text_characters": 3153,
+      "retained_text_characters": 3153,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 35,
+      "original_text_characters": 2487,
+      "retained_text_characters": 2487,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 36,
+      "original_text_characters": 2251,
+      "retained_text_characters": 2251,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 37,
+      "original_text_characters": 2696,
+      "retained_text_characters": 2696,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 38,
+      "original_text_characters": 2848,
+      "retained_text_characters": 2848,
+      "flagged_spans": 0,
+      "warning": null
+    },
+    {
+      "page": 39,
+      "original_text_characters": 796,
+      "retained_text_characters": 796,
+      "flagged_spans": 0,
+      "warning": null
+    }
+  ],
+  "warning": "Visibility heuristics only. Legitimate OCR, accessibility text, and small labels may be flagged. Review findings before using sanitized output."
+}

@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/sourcetrust/__init__.py
+src/sourcetrust/cli.py
+src/sourcetrust/scanner.py
+src/sourcetrust_local.egg-info/PKG-INFO
+src/sourcetrust_local.egg-info/SOURCES.txt
+src/sourcetrust_local.egg-info/dependency_links.txt
+src/sourcetrust_local.egg-info/entry_points.txt
+src/sourcetrust_local.egg-info/requires.txt
+src/sourcetrust_local.egg-info/top_level.txt
+tests/test_scanner.py

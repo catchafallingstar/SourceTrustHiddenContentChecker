@@ -1,0 +1,161 @@
+Thinking...
+Hmm, the user has provided a list of academic references related to shadow [K
+removal in computer vision. This appears to be a bibliography of papers on [K
+this specific topic, showing various approaches from different researchers [K
+and conferences.
+
+I notice these references cover several years, from 2014 to 2024, and inclu[5D[K
+include papers from major computer vision conferences like CVPR, ECCV, and [K
+the Springer journal Applied Intelligence. The papers discuss different tec[3D[K
+techniques including GANs, cycle-consistency approaches, self-supervised me[2D[K
+methods, and physics-based models for shadow removal.
+
+The user might be a researcher or student working on shadow removal techniq[7D[K
+techniques who needs to understand the landscape of this field. They could [K
+be looking for guidance on which papers to read or trying to determine the [K
+most relevant or recent contributions to this area.
+
+I should provide a comprehensive review of these references, organizing the[3D[K
+them by year, conference, and methodology to help the user see the progress[8D[K
+progression and diversity of approaches in this field. This would give them[4D[K
+them a good overview of the state of research on shadow removal techniques.[11D[K
+techniques.
+
+I can highlight the key techniques mentioned across these papers, such as G[1D[K
+GANs, self-supervised learning, cycle-consistency, and physics-based approa[6D[K
+approaches. I'll also note the major conferences where shadow removal resea[5D[K
+research has been published, which could help the user understand where to [K
+look for future papers in this area.
+
+For each paper, I'll summarize the main contribution and methodology briefl[6D[K
+briefly, focusing on the most relevant ones while providing context for the[3D[K
+the earlier foundational work. This should give the user a good sense of th[2D[K
+the technical developments in shadow removal research over time.
+
+I should also point out any notable trends or patterns, like the shift towa[4D[K
+toward self-supervised methods or the use of physics-inspired models, which[5D[K
+which might be helpful for someone trying to identify gaps or opportunities[13D[K
+opportunities in this research area.
+...done thinking.
+
+Okay, here is a review of the provided references, focusing on their releva[6D[K
+relevance to shadow removal in computer vision and organizing them by publi[5D[K
+publication year and conference/journal.
+
+These references clearly demonstrate a rapid advancement in the field of sh[2D[K
+shadow removal in computer vision, particularly over the last few years.
+
+**Overall Field:** The research focuses on removing shadows from images, wh[2D[K
+which is a challenging task due to the complex interaction of light with su[2D[K
+surfaces. Various techniques are explored, including Generative Adversarial[11D[K
+Adversarial Networks (GANs), self-supervised learning, decomposition approa[6D[K
+approaches (physical or image-based), cycle-consistency, and model-driven m[1D[K
+methods.
+
+## Breakdown by Year/Conference
+
+1.  **2014 (Kingma & Ba):** *Adam* is a foundational paper in deep learning[8D[K
+learning, introducing a robust stochastic optimization algorithm. While not[3D[K
+not directly about shadow removal, it provides a crucial tool used in many [K
+of the subsequent papers listed, especially those using deep neural network[7D[K
+networks. Citations here are likely for the optimization method used in tra[3D[K
+training the shadow removal models.
+2.  **2017 (Qu et al.):** *DeShadeNet* appears to be one of the earlier dee[3D[K
+deep learning-based approaches for shadow removal presented at CVPR, introd[6D[K
+introducing the concept of multi-context embedding.
+3.  **2019 (Lacoste et al.):** *Quantifying the carbon emissions* highlight[9D[K
+highlights the importance of considering the environmental impact of AI mod[3D[K
+models, a critical perspective relevant to all the techniques discussed.
+4.  **2019 (Le & Samaras):** *Shadow removal via shadow image decomposition[13D[K
+decomposition* and *Shadow removal via image decomposition*. These papers b[1D[K
+by Le and Samaras are foundational, proposing the idea of decomposing the s[1D[K
+shadowed image into its constituent parts (original image + shadow componen[8D[K
+component) to facilitate removal. This decomposition concept is echoed in m[1D[K
+many later papers.
+5.  **2020 (Le & Samaras):** Further work by Le and Samaras on the topic, l[1D[K
+likely building upon or refining the 2019 ideas, presented in the ECCV work[4D[K
+workshop volume.
+6.  **2021 (Nuriel et al.):** *Permuted AdaIN* focuses on image classificat[11D[K
+classification but introduces a technique (conditional batch normalization)[14D[K
+normalization) that might be relevant for handling illumination variations,[11D[K
+variations, which is a key aspect of shadow removal. (Cited in the context [K
+of improving shadow removal models).
+7.  **2021 (Liu et al.):** *From shadow generation to shadow removal* prese[5D[K
+presents a CycleGAN-based approach for unpaired shadow removal, introducing[11D[K
+introducing the C2ShadowGAN concept. This is a significant early GAN-based [K
+method for this specific challenging problem (unpaired data).
+8.  **2022 (Li et al.):** *Ap Shadow Net* uses concepts from atmospheric ph[2D[K
+physics and the Poisson equation, showing how domain-specific knowledge can[3D[K
+can be integrated into deep learning models for shadow removal. (Cited alon[4D[K
+alongside other physics-inspired methods).
+9.  **2022 (Wan et al.):** *Style-guided shadow removal* presents a method [K
+using style transfer principles to guide the shadow removal process, likely[6D[K
+likely contributing to more visually plausible results.
+10. **2022 (Zhu et al.):** *RIS-GAN* explicitly uses GANs (likely CycleGAN [K
+or similar) and explores residual and illumination decomposition, building [K
+directly on the foundational work of Le and Samaras from 2019.
+11. **2022 (Zhu et al.):** *Efficient model-driven network* presents Biject[6D[K
+Bijective Mapping Network (BiMapNet) for shadow removal, emphasizing effici[6D[K
+efficiency and physical plausibility, likely building on ideas from Le and [K
+Qu et al.
+12. **2022 (Wang et al.):** *Progressive recurrent network* for shadow remo[4D[K
+removal, suggesting the use of recurrent architectures to handle the comple[6D[K
+complexity of shadows iteratively or sequentially.
+13. **2022 (Mei et al.):** *Latent feature-guided diffusion models* introdu[7D[K
+introduce using Diffusion Models for shadow removal, leveraging recent adva[4D[K
+advancements in generative modeling.
+14. **2023 (Kang et al.):** *C2shadowgan: Cycle-in-cycle generative adversa[7D[K
+adversarial network* presents the C2ShadowGAN method, explicitly building o[1D[K
+on the CycleGAN idea introduced by Liu et al. in 2021, aiming for better un[2D[K
+unpaired shadow removal.
+15. **2023 (Niu et al.):** *A boundary-aware network* focuses on preserving[10D[K
+preserving object boundaries during shadow removal, addressing a common fai[3D[K
+failure mode in segmentation-based approaches.
+16. **2024 (Koutsiou et al.):** *Sushe: Simple unsupervised shadow removal*[8D[K
+removal* proposes a simpler method for unsupervised shadow removal, aiming [K
+for ease of deployment and use without paired examples.
+17. **2024 (Wang et al.):** *Progressive recurrent network* presents a simi[4D[K
+similar method (Progressive Recurrent Network) for shadow removal, likely b[1D[K
+building on or being concurrent with the 2022 recurrent network idea.
+18. **2024 (Kubiak et al.):** *S3r-net* proposes a single-stage self-superv[11D[K
+self-supervised approach for shadow removal, likely contributing to the tre[3D[K
+trend of simplifying and making shadow removal models more accessible via s[1D[K
+self-supervision.
+19. **2024 (Mei et al.):** *Latent feature-guided diffusion models* present[7D[K
+presents a follow-up or refinement of the 2024 Diffusion Model idea for sha[3D[K
+shadow removal.
+20. **2024 (Xiao et al.):** *Homoformer: Homogenized transformer* presents [K
+a Transformer-based architecture (Homoformer) specifically designed for sha[3D[K
+shadow removal, capitalizing on the success of Transformers in computer vis[3D[K
+vision tasks.
+
+## Key Techniques Covered
+
+*   **GANs (Early Approaches):** CycleGAN (Liu 2021), RIS-GAN (Zhu 2022), C[1D[K
+C2ShadowGAN (Kang 2023).
+*   **Self-Supervised Learning:** S3r-net (Kubiak 2024), Sushe (Koutsiou 20[2D[K
+2024).
+*   **Cycle-Consistency:** C2ShadowGAN (Kang 2023) explicitly uses cycle-co[8D[K
+cycle-consistency.
+*   **Physics-Based Decomposition:** Le (2019), Zhu (2022), BiMapNet (Zhu 2[1D[K
+2022).
+*   **Image Decomposition:** Le (2019), Qu (2017), RIS-GAN (Zhu 2022).
+*   **Boundary-Awareness:** Niu (2023).
+*   **Diffusion Models:** Mei (2024).
+*   **Style-Guidance:** Wan (2022).
+*   **Transformers:** Homoformer (Xiao 2024).
+*   **Efficiency:** Zhu (2022).
+
+## Summary
+
+The list shows a progression from early deep learning methods (2017-2019) b[1D[K
+based on decomposition and paired data, to more recent GAN-based and self-s[6D[K
+self-supervised approaches (2021-2024) that tackle the unpaired data challe[6D[K
+challenge and aim for simpler, more efficient solutions. The field is activ[5D[K
+active and evolving rapidly, with contributions from various perspectives ([1D[K
+(GANs, diffusion models, transformers, physics-informed models, self-superv[11D[K
+self-supervision). Many papers build upon the foundational concepts introdu[7D[K
+introduced by Le and Samaras (2019) and explore different architectures and[3D[K
+and loss functions to improve performance, especially for unpaired data sce[3D[K
+scenarios.
+
