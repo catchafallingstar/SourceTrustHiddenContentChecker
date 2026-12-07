@@ -1,6 +1,5 @@
 # SourceTrust — Testing Guide
 
-SI 101 · Fall 2026 | SourceTrust MVP 0.1.0
 
 ## 1. Install and run on a PDF of your choice
 
