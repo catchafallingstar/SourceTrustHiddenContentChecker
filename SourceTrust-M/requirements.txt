@@ -1,0 +1,6 @@
+# SourceTrust runtime dependency (also declared in pyproject.toml).
+PyMuPDF>=1.26,<2
+
+# Install the local SourceTrust package and its command-line entry point.
+# Run pip from the SourceTrust-M directory containing pyproject.toml.
+.
